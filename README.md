@@ -1,38 +1,63 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:3730a3,100:7c3aed&height=230&section=header&text=Ajay%20Pranav&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=I%20build%20systems%20that%20think%20%E2%80%94%20LLM%20engines%20%C2%B7%20dev%20tools%20%C2%B7%20full-stack%20products&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Ajay Pranav" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:3730a3,100:7c3aed&height=230&section=header&text=Ajay%20Pranav&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=I%20build%20systems%20that%20think%20%E2%80%94%20languages%20%C2%B7%20LLM%20engines%20%C2%B7%20tools%20for%20coding%20agents&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Ajay Pranav" />
 
 <a href="https://portfolio-two-snowy-94.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Writing+an+LLM+inference+engine+from+scratch;Designing+a+language+with+a+time+machine+built+in;Shipping+AI-native+web+apps+end+to+end;CSE+%40+VIT+Vellore" alt="What I'm doing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Shipped+Hindsight+0.5%3A+a+language+you+can+debug+backwards;Writing+an+LLM+inference+engine+from+scratch;Building+memory+for+coding+agents;Open+to+remote+internships+%C2%B7+CSE+%40+VIT+Vellore" alt="What I'm doing" />
 </a>
 
 <p>
   <a href="https://portfolio-two-snowy-94.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/ajay-pranav-balakrishnan-95a992375"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/ajay-pranav/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:ajaypranav25@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=Ajaypranav25&style=for-the-badge&color=3730a3&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 </div>
 
-## Right now &nbsp;<sub><sup>· November 2026</sup></sub>
+## Right now &nbsp;<sub><sup>· December 2026</sup></sub>
 
-- **Building [LIEFS](https://github.com/Ajaypranav25/LIEFS)**, an LLM inference engine written in raw PyTorch. It runs any Hugging Face model through five engines (naive → KV-cache → continuous batching → paged attention → INT8) and benchmarks your hardware.
-- **Designing [Hindsight](https://github.com/Ajaypranav25/Hindsight)**, a small programming language whose VM records every step, so you can scrub execution *backwards*.
-- **Studying** B.Tech Computer Science & Engineering at **VIT Vellore**.
+- **Shipped [Hindsight 0.5](https://github.com/Ajaypranav25/Hindsight)**, a small programming language whose VM records every step so you can debug *backwards*. It ships as a desktop app for Windows, macOS and Linux, an npm package ([`hindsight-lang`](https://www.npmjs.com/package/hindsight-lang)), a VS Code extension and an MCP server that AI agents can drive.
+- **Built [maggi-cl](https://github.com/Ajaypranav25/maggi-cl)**, memory and context economy for coding agents: it turns Claude Code transcripts into a searchable local index and cuts long command output by ~97% before it reaches the model.
+- **Building [LIEFS](https://github.com/Ajaypranav25/LIEFS)**, an LLM inference engine in raw PyTorch (KV cache → continuous batching → paged attention → INT8) that benchmarks your hardware.
+- **Contributing to open source**: 6 merged PRs to [AiDEX](https://github.com/Astraive/AiDEX), a Rust + Tauri desktop app.
+- **Looking for a remote internship** in backend, AI/LLM systems or developer tools, part-time now or full-time for summer 2027. [Email me](mailto:ajaypranav25@gmail.com).
 
 ```ts
 const ajay = {
-  focus:      ["LLM systems", "developer tools", "AI-native web apps"],
-  languages:  ["Python", "TypeScript", "Rust", "C++", "SQL"],
-  principle:  "Ship it tested, deployed and documented, not just demoed.",
-  askMeAbout: ["inference internals", "agent design", "full-stack architecture"],
+  studying:   "B.Tech CSE @ VIT Vellore (2025 – 2029)",
+  focus:      ["LLM systems", "developer tools", "languages & debuggers", "AI-native apps"],
+  languages:  ["Python", "TypeScript", "SQL", "C++", "Rust"],
+  principle:  "Ship it tested, released and documented, not just demoed.",
+  askMeAbout: ["time-travel debugging", "inference internals", "MCP & agent tooling"],
 };
 ```
 
 ## Featured work
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+### [Hindsight](https://github.com/Ajaypranav25/Hindsight) &nbsp;<a href="https://ajaypranav25.github.io/Hindsight/"><img src="https://img.shields.io/badge/download-22c55e?style=flat-square&logo=github&logoColor=white" alt="download" /></a> <a href="https://www.npmjs.com/package/hindsight-lang"><img src="https://img.shields.io/npm/v/hindsight-lang?style=flat-square&label=npm" alt="npm" /></a>
+**A tiny language with a time machine built in**
+
+A bytecode VM that records its own execution. Step in, over and out *in both directions*, ask where any value came from, fork the past with a what-if, or let the bug finder name the faulty function. Rebuilding any step takes under 1 ms. ~3,900 tests, released by CI to npm, GitHub Releases and the VS Code Marketplace.
+
+<code>TypeScript</code> <code>Compiler</code> <code>Bytecode VM</code> <code>Electron</code> <code>MCP</code>
+
+</td>
+<td width="50%" valign="top">
+
+### [maggi-cl](https://github.com/Ajaypranav25/maggi-cl)
+**Memory and context economy for coding agents**
+
+Mines Claude Code transcripts into a local index, so a new session can ask what fixed this error last time. `maggi-cl run` turns 178k tokens of command output into 6k, and `outline` maps a 2,000-line file in ~200 tokens. Ships as a Claude Code plugin and as release binaries for every OS.
+
+<code>TypeScript</code> <code>Bun</code> <code>SQLite</code> <code>Claude Code plugin</code>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -46,12 +71,12 @@ Load any Hugging Face model and compare five inference engines side by side. Eac
 </td>
 <td width="50%" valign="top">
 
-### [Hindsight](https://github.com/Ajaypranav25/Hindsight)
-**A tiny language with a time machine built in**
+### [WALL-E & EVE's Signal](https://github.com/Ajaypranav25/WALL-E-and-EVE-s-Signal) &nbsp;<a href="https://wall-e-and-eve-s-signal.vercel.app"><img src="https://img.shields.io/badge/live-22c55e?style=flat-square&logo=vercel&logoColor=white" alt="live" /></a>
+**An autonomous agent that reasons under uncertainty**
 
-A bytecode VM that records its own execution. You can step in, over and out *in both directions*, ask any variable where its value came from, and watch the heap rewire as you scrub. Rebuilding any step takes under 1 ms.
+Keeps a Bayesian belief over a hidden target, plans against a limited battery, and can hand strategy to Claude. Every mission replays in a React visualizer with a belief heatmap. 98 tests, ~97% coverage.
 
-<code>TypeScript</code> <code>Compiler</code> <code>Bytecode VM</code> <code>Vite</code>
+<code>Python</code> <code>FastAPI</code> <code>Bayesian inference</code> <code>Claude</code> <code>React</code>
 
 </td>
 </tr>
@@ -63,17 +88,17 @@ A bytecode VM that records its own execution. You can step in, over and out *in 
 
 Renders pages in headless Chromium, masks timestamps, ads and tokens, and confirms every change with a second render. Alerts go to email, Telegram or Discord. A URL watched by 200 users is fetched only once.
 
-<code>Next.js 15</code> <code>BullMQ</code> <code>Redis</code> <code>Playwright</code> <code>Prisma</code> <code>PostgreSQL</code>
+<code>Next.js 15</code> <code>BullMQ</code> <code>Redis</code> <code>Playwright</code> <code>PostgreSQL</code>
 
 </td>
 <td width="50%" valign="top">
 
-### [WALL-E & EVE's Signal](https://github.com/Ajaypranav25/WALL-E-and-EVE-s-Signal) &nbsp;<a href="https://wall-e-and-eve-s-signal.vercel.app"><img src="https://img.shields.io/badge/live-22c55e?style=flat-square&logo=vercel&logoColor=white" alt="live" /></a>
-**An autonomous agent that reasons under uncertainty**
+### [Origins](https://github.com/Ajaypranav25/BIGBANG) &nbsp;<a href="https://bigbang-hazel.vercel.app"><img src="https://img.shields.io/badge/live-22c55e?style=flat-square&logo=vercel&logoColor=white" alt="live" /></a>
+**13.8 billion years as one scrollable 3D timeline**
 
-Keeps a Bayesian belief over a hidden target, plans against a limited battery, and can hand strategy to Claude. Every mission replays in a React visualizer with a belief heatmap. 98 tests, ~97% coverage.
+From the Big Bang to 2026 in 19 chapters: procedural GLSL shaders, Blender-built creatures and a WebGL liquid-glass interface, scroll-driven with a full 360° camera.
 
-<code>Python</code> <code>FastAPI</code> <code>Bayesian inference</code> <code>Claude</code> <code>React</code>
+<code>React Three Fiber</code> <code>GLSL</code> <code>Blender</code> <code>Vite</code>
 
 </td>
 </tr>
@@ -90,10 +115,10 @@ Keeps a Bayesian belief over a hidden target, plans against a limited battery, a
 | [OrdinaryMatter](https://github.com/Ajaypranav25/Ordinarymatter) | Monitor and steer AI coding sessions from your phone | Node.js · WebSockets · Expo · Cloudflare |
 | [ProgressIQ](https://github.com/Ajaypranav25/progressiq) | Diabetic retinopathy grading with Grad-CAM evidence heatmaps | PyTorch · ResNet-50 · FastAPI |
 | [SKIP.EXE](https://github.com/Ajaypranav25/skip-exe) · [live](https://skip-exe.vercel.app/) | Attendance planner for VIT's VTOP portal: plan skips and see projected attendance update live | JavaScript · Supabase |
-| [Digital Twin Warehouse](https://github.com/Ajaypranav25/DIGITAL-TWIN-WAREHOUSE-MANAGEMENT) | Live warehouse twin on a 15-table 3NF PostgreSQL schema, with trigger-based anomaly alerts and time-travel snapshots | PostgreSQL · PL/pgSQL |
-| [VIT Cab Share](https://github.com/Ajaypranav25/vitcabshare) | Ride sharing for VIT students, with OAuth restricted to campus emails and double-booking prevention | Flask · SQLAlchemy · OAuth 2.0 |
-| [TaskMarket](https://github.com/Ajaypranav25/TaskMarket) | Task marketplace where an LLM grades the submitted work | Django · DRF · React · PostgreSQL |
-| [AlgoTrader](https://github.com/Ajaypranav25/algotrader) | Algorithmic trading framework with backtesting and technical indicators | Python · Pandas · NumPy |
+| [Digital Twin Warehouse](https://github.com/Ajaypranav25/DIGITAL-TWIN-WAREHOUSE-MANAGEMENT) · [live](https://digital-twin-warehouse-management.vercel.app) | Live warehouse twin on a 15-table 3NF PostgreSQL schema, with trigger-based anomaly alerts and time-travel snapshots | PostgreSQL · PL/pgSQL |
+| [VIT Cab Share](https://github.com/Ajaypranav25/vitcabshare) · [live](https://vitcabshare.vercel.app) | Ride sharing for VIT students, with OAuth restricted to campus emails and double-booking prevention | Flask · SQLAlchemy · OAuth 2.0 |
+| [TaskMarket](https://github.com/Ajaypranav25/TaskMarket) | Task marketplace where an LLM grades the submitted work | Django · DRF · Claude API |
+| [AlgoTrader](https://github.com/Ajaypranav25/algotrader) | Intraday trading system with Gemini signals, a risk engine with a kill switch, and a live WebSocket dashboard | FastAPI · React · WebSockets |
 
 </details>
 
@@ -101,9 +126,9 @@ Keeps a Bayesian belief over a hidden target, plans against a limited battery, a
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,rust,cpp,pytorch,fastapi,django,flask,nodejs,express&perline=11" alt="Languages and backend" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,cpp,rust,pytorch,fastapi,django,flask,nodejs,bun&perline=11" alt="Languages and backend" />
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,postgres,redis,prisma,supabase,sqlite,docker,vercel,cloudflare,git,linux&perline=14" alt="Frontend, data and infrastructure" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,electron,threejs,tailwind,postgres,redis,prisma,supabase,sqlite,docker,githubactions,vercel,git,linux&perline=16" alt="Frontend, data and infrastructure" />
 
 </div>
 
@@ -126,7 +151,7 @@ Keeps a Bayesian belief over a hidden target, plans against a limited battery, a
 
 <div align="center">
 
-**Building something interesting? I'd love to hear about it.** &nbsp;[Say hello →](mailto:ajaypranav25@gmail.com)
+**Hiring a remote intern, or building something interesting? I'd love to hear about it.** &nbsp;[Say hello →](mailto:ajaypranav25@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,45:3730a3,100:0f172a&height=110&section=footer" width="100%" alt="" />
 
