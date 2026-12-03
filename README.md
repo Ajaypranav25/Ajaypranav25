@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:3730a3,100:7c3aed&height=230&section=header&text=Ajay%20Pranav&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=I%20build%20systems%20that%20think%20%E2%80%94%20languages%20%C2%B7%20LLM%20engines%20%C2%B7%20tools%20for%20coding%20agents&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Ajay Pranav" />
 
 <a href="https://portfolio-two-snowy-94.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Shipped+Hindsight+0.5%3A+a+language+you+can+debug+backwards;Writing+an+LLM+inference+engine+from+scratch;Building+memory+for+coding+agents;Open+to+remote+internships+%C2%B7+CSE+%40+VIT+Vellore" alt="What I'm doing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Shipped+Hindsight+0.5%3A+a+language+you+can+debug+backwards;Writing+an+LLM+inference+engine+from+scratch;Building+memory+for+coding+agents;CSE+%40+VIT+Vellore" alt="What I'm doing" />
 </a>
 
 <p>
@@ -21,7 +21,7 @@
 - **Built [maggi-cl](https://github.com/Ajaypranav25/maggi-cl)**, memory and context economy for coding agents: it turns Claude Code transcripts into a searchable local index and cuts long command output by ~97% before it reaches the model.
 - **Building [LIEFS](https://github.com/Ajaypranav25/LIEFS)**, an LLM inference engine in raw PyTorch (KV cache → continuous batching → paged attention → INT8) that benchmarks your hardware.
 - **Contributing to open source**: 6 merged PRs to [AiDEX](https://github.com/Astraive/AiDEX), a Rust + Tauri desktop app.
-- **Looking for a remote internship** in backend, AI/LLM systems or developer tools, part-time now or full-time for summer 2027. [Email me](mailto:ajaypranav25@gmail.com).
+- **Studying** B.Tech Computer Science & Engineering at **VIT Vellore**.
 
 ```ts
 const ajay = {
@@ -151,7 +151,7 @@ From the Big Bang to 2026 in 19 chapters: procedural GLSL shaders, Blender-built
 
 <div align="center">
 
-**Hiring a remote intern, or building something interesting? I'd love to hear about it.** &nbsp;[Say hello →](mailto:ajaypranav25@gmail.com)
+**Building something interesting? I'd love to hear about it.** &nbsp;[Say hello →](mailto:ajaypranav25@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,45:3730a3,100:0f172a&height=110&section=footer" width="100%" alt="" />
 
